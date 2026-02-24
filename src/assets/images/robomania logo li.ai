@@ -1,0 +1,59 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%Title: RoboMania 2026 Logo
+%%BoundingBox: 0 0 500 150
+%%LanguageLevel: 2
+%%EndComments
+
+% --- Color Definitions ---
+/MetalGrey { 0.4 0.4 0.4 setrgbcolor } def
+/DeepRust  { 0.5 0.2 0.1 setrgbcolor } def
+/GlowRed   { 1.0 0.0 0.0 setrgbcolor } def
+
+% --- Font Setup ---
+/Helvetica-Bold findfont 80 scalefont setfont
+
+% --- Draw "ROBO" ---
+newpath
+20 50 moveto
+MetalGrey
+(ROBO) show
+
+% --- Draw the Gear (centered on the O) ---
+gsave
+    newpath
+    182 82 25 0 360 arc % Outer circle
+    closepath
+    0.7 setgray fill
+    
+    % Gear Teeth
+    182 82 translate
+    0 30 330 {
+        gsave
+            rotate
+            newpath
+            -5 22 moveto 5 22 lineto 7 32 lineto -7 32 lineto
+            closepath fill
+        grestore
+    } for
+grestore
+
+% --- Draw "MANIA" ---
+newpath
+260 50 moveto
+DeepRust
+(MANIA) show
+
+% --- The "Terminator" Eye Effect ---
+% Adds a glowing red circle inside the last 'A'
+gsave
+    newpath
+    455 85 8 0 360 arc
+    GlowRed fill
+    % Add a small white shine for the lens
+    newpath
+    457 87 2 0 360 arc
+    1 setgray fill
+grestore
+
+showpage
+%%EOF
