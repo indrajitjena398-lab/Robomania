@@ -39,10 +39,17 @@ const FooterSection = () => {
           <div className="space-y-2 text-sm text-muted-foreground mb-8">
             <p className="font-western text-foreground/80 text-base">Organized by Robostreaks Club</p>
             <p>Parala Maharaja Engineering College, Berhampur, Odisha</p>
-            <p className="inline-flex items-center gap-2">
-              <Phone className="w-4 h-4" />
-              <span>For any query contact +91 78479 14517</span>
-            </p>
+            <div className="text-center text-foreground leading-6 pt-1 space-y-1">
+              <p className="font-serif font-bold text-lg md:text-xl text-sand/90">For any query contact us</p>
+              <p className="inline-flex items-center gap-2 justify-center w-full font-normal">
+                <Phone className="w-4 h-4" />
+                <span>Om Pratyush Nayak, Co-ordinator (+91 78478 71132)</span>
+              </p>
+              <p className="inline-flex items-center gap-2 justify-center w-full font-normal">
+                <Phone className="w-4 h-4" />
+                <span>Neha Sabat, Co-ordinator (+91 78478 71132)</span>
+              </p>
+            </div>
           </div>
 
           {/* Social links */}

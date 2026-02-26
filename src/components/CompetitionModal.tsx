@@ -13,6 +13,7 @@ export interface Competition {
   registerLink: string;
   rulebookLink: string;
   rulebookFileName: string;
+  coordinators?: { name: string; phone: string }[];
 }
 
 interface CompetitionModalProps {
@@ -82,20 +83,30 @@ const CompetitionModal = ({ competition, onClose }: CompetitionModalProps) => {
               </div>
             </div>
 
-            {/* Rules */}
-            <div className="mb-6">
-              <h4 className="font-western text-lg text-foreground mb-3">📜 Rules</h4>
-              <ul className="space-y-2">
-                {competition.rules.map((rule, i) => (
-                  <li key={i} className="text-sm text-card-foreground/80 pl-4 border-l-2 border-accent/30">
-                    {rule}
-                  </li>
-                ))}
-              </ul>
-            </div>
+            {competition.coordinators && competition.coordinators.length > 0 && (
+              <div className="mt-6">
+                <h4 className="font-western text-lg text-foreground mb-3">Event Coordinators Contact:</h4>
+                <div className="space-y-3">
+                  {competition.coordinators.map((coordinator) => (
+                    <div
+                      key={`${coordinator.name}-${coordinator.phone}`}
+                      className="bg-secondary/60 rounded-lg p-3 border border-border"
+                    >
+                      <p className="text-sm text-card-foreground font-medium">{coordinator.name}</p>
+                      <a
+                        href={`tel:${coordinator.phone.replace(/\s+/g, '')}`}
+                        className="text-sm text-primary hover:underline"
+                      >
+                        {coordinator.phone}
+                      </a>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
 
             {/* Actions */}
-            <div className="flex flex-col sm:flex-row gap-3">
+            <div className="flex flex-col sm:flex-row gap-3 mt-6">
               <a
                 href={competition.registerLink}
                 target="_blank"

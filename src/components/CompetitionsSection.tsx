@@ -28,8 +28,12 @@ const competitions: Competition[] = [
       'Judges\' decision is final',
     ],
     registerLink: 'https://forms.gle/sfYYKYbFcFYpNTTB9',
-    rulebookLink: 'https://drive.google.com/file/d/1AFAhASM3ff0sxmburJlaNNfxn1TW3EZ2/view?usp=drivesdk',
+    rulebookLink: 'https://drive.google.com/file/d/1Gfm_eCegnJeRj9vAdcCI2AM48fQyy8Dp/view?usp=drivesdk',
     rulebookFileName: 'ROBORACE-Rulebook.pdf',
+    coordinators: [
+      { name: 'Sagar Swarup Sahoo', phone: '+91 8327777061' },
+      { name: 'Aditya Prasad Samanta', phone: '+91 7978704186' },
+    ],
   },
   {
     id: 'hackathon',
@@ -44,7 +48,7 @@ const competitions: Competition[] = [
       { place: '3rd Place', amount: '₹3,000' },
     ],
     rules: [
-      'Team of 3–5 members same college',
+      'Team of 3–5 members any college',
       'Theme: IoT-based solutions',
       'Duration: Day 1: 6 hr + Day 2: 4 hr',
       'Bring your own laptops and hardware',
@@ -54,8 +58,12 @@ const competitions: Competition[] = [
       'Internet access will be provided',
     ],
     registerLink: 'https://forms.gle/bUPH21r7zBHcGc4h7',
-    rulebookLink: 'https://drive.google.com/file/d/1JnvRFszTxyC0HUXVSIE0-wJTCArokhgI/view?usp=drivesdk',
+    rulebookLink: 'https://drive.google.com/file/d/1VqF7IIQ7LKo6PpMw8RLkxyMEe6rCvEoU/view?usp=drivesdk',
     rulebookFileName: 'TIC-Rulebook.pdf',
+    coordinators: [
+      { name: 'Arpit Kumar Khamari', phone: '+91 8093591188' },
+      { name: 'Srusti Sikha Tripathy', phone: '+91 9348526887' },
+    ],
   },
   {
     id: 'linefollower',
@@ -77,8 +85,12 @@ const competitions: Competition[] = [
       'Robot must stay on track — 2 derails = disqualification',
     ],
     registerLink: 'https://forms.gle/PFddXReoTzBNTjje7',
-    rulebookLink: 'https://drive.google.com/file/d/1C7WpJooLl3qVG9cqA46IdfK1UAl2A2Rt/view?usp=drivesdk',
+    rulebookLink: 'https://drive.google.com/file/d/1nXPg4mvcYbyCMm7BDFbODoeYRvjam69T/view?usp=drivesdk',
     rulebookFileName: 'LINE-FOLLOWER-Rulebook.pdf',
+    coordinators: [
+      { name: 'Piyus Patra', phone: '+91 9348986084' },
+      { name: 'Mihir Kumar Panda', phone: '+91 7752099950' },
+    ],
   },
   {
     id: 'robosumo',
@@ -103,8 +115,12 @@ const competitions: Competition[] = [
       'No destructive mechanisms allowed',
     ],
     registerLink: 'https://forms.gle/WKmQuus3tzhRaswF9',
-    rulebookLink: 'https://drive.google.com/file/d/1aHk96whCaQsXtP6w73JlsuF_ctdOViBs/view?usp=drivesdk',
+    rulebookLink: 'https://drive.google.com/file/d/1MO27DKSl_cA3FBCxOEYo2Wo2RUg-TeL2/view?usp=drivesdk',
     rulebookFileName: 'ROBO-SUMO-Rulebook.pdf',
+    coordinators: [
+      { name: 'Avinash Mahapatra', phone: '+91 6371626623' },
+      { name: 'Swastik Das', phone: '+91 9861000831' },
+    ],
   },
 ];
 
