@@ -83,6 +83,27 @@ const FooterSection = () => {
 
           <div className="space-y-1 text-xs text-muted-foreground/50">
             <p>© 2026 All Rights Reserved.</p>
+            <p className="max-w-xl mx-auto px-2 text-[11px] leading-relaxed text-muted-foreground/70">
+              This site is protected by reCAPTCHA and the Google{' '}
+              <a
+                href="https://policies.google.com/privacy"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-accent"
+              >
+                Privacy Policy
+              </a>{' '}
+              and{' '}
+              <a
+                href="https://policies.google.com/terms"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-accent"
+              >
+                Terms of Service
+              </a>{' '}
+              apply.
+            </p>
             <Link
               to="/website-dev-team"
               className="text-sm font-bold text-foreground hover:text-accent transition-colors"

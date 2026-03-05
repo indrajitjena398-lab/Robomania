@@ -77,6 +77,10 @@ const MainHeader = () => {
               </Link>
             )}
 
+            {/* <Link to="/winners" className="text-foreground hover:text-accent transition-colors">
+              Winners
+            </Link> */}
+
             {isHome ? (
               <button onClick={() => handleAnchorClick('sponsors')} className="text-foreground hover:text-accent transition-colors">
                 Partners
@@ -135,6 +139,10 @@ const MainHeader = () => {
               <button onClick={handleMobilePartnersClick} className="text-foreground hover:text-accent transition-colors">
                 Partners
               </button>
+
+              {/* <Link to="/winners" onClick={closeMobileMenu} className="text-foreground hover:text-accent transition-colors">
+                Winners
+              </Link> */}
 
               <Link to="/gallery" onClick={closeMobileMenu} className="text-foreground hover:text-accent transition-colors">
                 Gallery

@@ -5,6 +5,7 @@ import roboraceImage from '@/assets/robomania2k26/roborace.png';
 import lineFollowerImage from '@/assets/robomania2k26/linefollwer.png';
 import robosumoImage from '@/assets/robomania2k26/robosumo.png';
 import ticImage from '@/assets/robomania2k26/TIC.png';
+import eventScheduleFile from '@/assets/robomania2k26/event.jpeg';
 
 const competitions: Competition[] = [
   {
@@ -227,6 +228,33 @@ const CompetitionsSection = () => {
             </motion.div>
           ))}
         </div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="mt-12 wood-texture rounded-xl p-6 md:p-8 border border-border/50"
+        >
+          <h3 className="text-2xl md:text-3xl font-western text-accent text-glow text-center mb-3">
+            Download Event Schedule
+          </h3>
+          <p className="text-sm text-muted-foreground text-center mb-6">
+            Click below to download the event schedule directly.
+          </p>
+
+          <a
+            href={eventScheduleFile}
+            download="event.jpeg"
+            className="block w-full max-w-xs mx-auto text-center py-2.5 rounded-lg font-western text-sm tracking-wider transition-all hover:scale-105"
+            style={{
+              background: 'linear-gradient(135deg, hsl(25 80% 45%), hsl(15 70% 35%))',
+              color: 'hsl(45 70% 93%)',
+              border: '1px solid hsl(43 60% 40%)',
+            }}
+          >
+            Download Now
+          </a>
+        </motion.div>
       </div>
 
       <CompetitionModal competition={selected} onClose={() => setSelected(null)} />

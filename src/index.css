@@ -130,3 +130,7 @@ html {
   90% { opacity: 0.4; }
   100% { transform: translateX(calc(100vw + 100px)) rotate(720deg); opacity: 0; }
 }
+
+.grecaptcha-badge {
+  visibility: hidden !important;
+}

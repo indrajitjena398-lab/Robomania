@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { Megaphone } from 'lucide-react';
 
 const AccommodationSection = () => {
   return (
@@ -48,6 +49,11 @@ const AccommodationSection = () => {
 
             <p className="text-sm text-card-foreground/85 mb-5 pl-4 border-l-2 border-accent/40">
               Seats are limited and will be allotted on a first come first served basis.
+            </p>
+
+            <p className="text-sm font-bold text-destructive mb-5 pl-4 border-l-2 border-destructive/60 flex items-center gap-2">
+              <Megaphone className="h-4 w-4 text-destructive" aria-hidden="true" />
+              No accomodation will be provided at spot registration.
             </p>
 
             <a

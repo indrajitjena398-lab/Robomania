@@ -18,7 +18,7 @@ const stops: TimelineStop[] = [
   {
     id: 2,
     title: 'Registration Ending',
-    date: 'Closing Soon',
+    date: '05-03-2026',
     subtitle: 'Register Fast! 🏇',
   },
   {
